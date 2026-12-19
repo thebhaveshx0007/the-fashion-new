@@ -1,0 +1,432 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THE FASHION | Raj Tailor</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #101010;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: #080808;
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  border-bottom: 1px solid #b99550;
+}
+
+.logo {
+  color: #d8b56d;
+  font-size: 25px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+nav a:hover {
+  color: #d8b56d;
+}
+
+.hero {
+  min-height: 540px;
+  padding: 100px 8%;
+  display: flex;
+  align-items: center;
+  background:
+  linear-gradient(90deg, #000000e8, #00000066),
+  url("https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=1600&q=85")
+  center/cover;
+}
+
+.hero h1 {
+  font-size: clamp(45px, 8vw, 85px);
+  color: #d8b56d;
+  margin: 15px 0;
+}
+
+.hero p {
+  font-size: 19px;
+  max-width: 550px;
+  line-height: 1.7;
+}
+
+.small {
+  color: #d8b56d;
+  letter-spacing: 4px;
+}
+
+.btn {
+  display: inline-block;
+  background: #d8b56d;
+  color: black;
+  padding: 14px 25px;
+  margin-top: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+section {
+  padding: 75px 8%;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.heading h2 {
+  font-size: 36px;
+  color: #d8b56d;
+  margin-bottom: 12px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #1d1d1d;
+  padding: 30px;
+  text-align: center;
+  border: 1px solid #49402e;
+  border-radius: 8px;
+}
+
+.card h3 {
+  color: #d8b56d;
+  margin: 15px 0;
+}
+
+.card p {
+  color: #ccc;
+  line-height: 1.6;
+}
+
+.about {
+  background: #191919;
+  text-align: center;
+}
+
+.about p {
+  max-width: 700px;
+  margin: 15px auto;
+  color: #ccc;
+  line-height: 1.8;
+}
+
+.contact {
+  text-align: center;
+}
+
+.contact p {
+  margin: 12px;
+  color: #ddd;
+}
+
+footer {
+  background: black;
+  padding: 25px;
+  text-align: center;
+  color: #d8b56d;
+}
+
+@media(max-width:600px) {
+  header {
+    flex-direction: column;
+  }
+  nav a {
+    display: inline-block;
+    margin: 6px;
+  }
+}
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Better buttons */
+button, .btn {
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+button:hover, .btn:hover {
+    transform: scale(1.05);
+}
+
+/* Better headings */
+h1, h2, h3 {
+    letter-spacing: 1px;
+}
+
+/* Mobile friendly */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+}/* Professional service cards */
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.service {
+    background: #222;
+    color: white;
+    padding: 25px;
+    border: 1px solid #d4af37;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.service:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(212, 175, 55, 0.25);
+}
+
+.service h3 {
+    color: #d4af37;
+}
+/* Mobile responsive design */
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    section {
+        padding: 20px 12px;
+    }
+
+    input, select, textarea {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 12px;
+        margin-bottom: 12px;
+    }
+
+    button {
+        width: 100%;
+        padding: 14px;
+    }
+
+    .services {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">THE FASHION</div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <div>
+    <div class="small">STYLE • QUALITY • PERFECTION</div>
+
+    <h1>THE FASHION</h1>
+
+    <p>
+      Welcome to Raj Tailor.
+      We make your style special with
+      quality stitching and perfect fitting.
+    </p>
+
+    <a href="#contact" class="btn">CONTACT US</a>
+  </div>
+</div>
+
+<section id="services">
+  <div class="heading">
+    <h2>OUR SERVICES</h2>
+    <p>Our Tailoring Collection</p>
+  </div>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>Men's Wear</h3>
+      <p>Shirts, Pants, Suits and Custom Stitching.</p>
+    </div>
+
+    <div class="card">
+      <h3>Women's Wear</h3>
+      <p>Blouse, Suits and Custom Designs.</p>
+    </div>
+
+    <div class="card">
+      <h3>Alterations</h3>
+      <p>Perfect fitting and clothing alterations.</p>
+    </div>
+
+  </div>
+</section>
+<section id="prices" class="about">
+    <h2>OUR PRICE LIST</h2>
+    <div class="services">
+        <div class="service">
+            <h3>Shirt Stitching</h3>
+            <p>Starting ₹300</p>
+        </div>
+        <div class="service">
+            <h3>Pant Stitching</h3>
+            <p>Starting ₹400</p>
+        </div>
+        <div class="service">
+            <h3>Kurta Stitching</h3>
+            <p>Starting ₹500</p>
+        </div>
+        <div class="service">
+            <h3>Blouse Stitching</h3>
+            <p>Starting ₹300</p>
+        </div>
+    </div>
+</section>
+<section id="about" class="about">
+  <div class="heading">
+    <h2>ABOUT RAJ TAILOR</h2>
+  </div>
+
+  <p>
+    THE FASHION is the official website of
+    Raj Tailor. Our aim is to provide
+    stylish clothing, quality stitching
+    and customer satisfaction.
+  </p>
+
+  <p>
+    Visit our shop in Wena, Nalanda, Bihar.
+  </p>
+</section>
+
+<section id="contact" class="contact">
+  <div class="heading">
+    <h2>CONTACT US</h2>
+    <p>Visit Our Shop</p>
+  </div>
+
+  <p><b>Shop:</b> Raj Tailor</p>
+  <p><b>Brand:</b> THE FASHION</p>
+  <p><b>Location:</b> Wena, Nalanda, Bihar</p>
+
+  <a class="btn"
+     href="https://www.google.com/maps/search/?api=1&query=Wena+Nalanda+Bihar">
+     FIND OUR LOCATION
+  </a>
+</section>
+
+<footer>
+  © 2026 THE FASHION | RAJ TAILOR
+</footer>
+<a href="https://wa.me/917979956317?text=Hello%20Raj%20Tailor,%20mujhe%20kapde%20silwane%20ka%20order%20dena%20hai."
+   target="_blank"
+   style="position:fixed; bottom:20px; right:20px; background:#25D366; color:white; padding:15px 22px; border-radius:30px; text-decoration:none; font-weight:bold; z-index:9999;">
+   WhatsApp Order
+</a>
+<section id="order" class="about">
+    <h2>PLACE YOUR ORDER</h2>
+
+    <form id="orderForm">
+        <input type="text" id="customerName"
+               placeholder="Your Name" required>
+
+        <input type="tel" id="customerPhone"
+               placeholder="Mobile Number" required>
+
+        <select id="clothType" required>
+            <option value="">Select Clothing</option>
+            <option>Shirt</option>
+            <option>Pant</option>
+            <option>Kurta</option>
+            <option>Blouse</option>
+            <option>Other</option>
+        </select>
+
+        <input type="number" id="quantity"
+               placeholder="Quantity" min="1" required>
+
+        <textarea id="orderDetails"
+                  placeholder="Order Details"></textarea>
+
+        <button type="submit">Send Order on WhatsApp</button>
+    </form>
+</section>
+<script>
+document.getElementById("orderForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById("customerName").value;
+    const phone = document.getElementById("customerPhone").value;
+    const cloth = document.getElementById("clothType").value;
+    const quantity = document.getElementById("quantity").value;
+    const details = document.getElementById("orderDetails").value;
+
+    const message =
+        "NEW ORDER - THE FASHION\n\n" +
+        "Name: " + name + "\n" +
+        "Mobile: " + phone + "\n" +
+        "Clothing: " + cloth + "\n" +
+        "Quantity: " + quantity + "\n" +
+        "Details: " + details;
+
+    const shopNumber = "917979956317";
+
+    const url = "https://wa.me/" + shopNumber +
+                "?text=" + encodeURIComponent(message);
+
+    window.open(url, "_blank");
+});
+</script>
+</body>
+</html>
